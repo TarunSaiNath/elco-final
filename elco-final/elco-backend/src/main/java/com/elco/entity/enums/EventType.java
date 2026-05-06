@@ -1,0 +1,14 @@
+package com.elco.entity.enums;
+
+public enum EventType {
+    ENROLLED,
+    WAITLISTED,
+    COMPLETED,
+    CANCELLED,
+    CERTIFICATION_ISSUED,
+    CERTIFICATION_EXPIRED,
+    SKILL_ACQUIRED,
+    COURSE_VIEWED,
+    SESSION_ATTENDED,
+    LOGIN
+}
